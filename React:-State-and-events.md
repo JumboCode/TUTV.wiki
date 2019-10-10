@@ -11,6 +11,7 @@ Here are some intentionally vague steps on how to modify the code in the `hello`
 3. Add a `button` component in your `Hello` component somewhere. In the `onClick` handler for this button, use the setter function of your `counter` (hopefully named `setCounter()`) to increment `counter` by 1. Hint: You will need to wrap your code in another function. How would you do that?
 4. In your `Hello` component, display the text "The counter was clicked {counter} times." Figure out how you can make the _value_ of the `counter` variable show up in this text instead of the word "counter". Hint: the answer is easier/more confusing than I am letting on.
 5. Check if your code works. If it works, send a message on the channel saying you are done! Good job!
+6. If you want, you can create a branch for your code and push it to the repository. Create a pull request if you want me to review your code, or if you just want practice with pull requests.
 
 Hopefully you are done with this example by this weekend so you have time to enjoy it. :) Don't hesitate to message our Slack channel for questions. I expect you to either be done with the example or have asked questions if you are stuck by our meeting on Monday. Good luck!
 
