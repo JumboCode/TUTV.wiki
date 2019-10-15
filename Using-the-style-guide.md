@@ -8,4 +8,6 @@ Using it is very simple. In your component's directory, create a file called `Re
     <Button />
     ```
 
+To see these in the styleguide, run `yarn run styleguide` in the `frontend` directory. You will be able to see your component live as you make changes to it. This method of testing your code is most appropriate when you are working on a small, isolated component that does not need the rest of the app to be running.
+
 As our project grows, these examples will become more complex, but the basic idea will remain the same.
