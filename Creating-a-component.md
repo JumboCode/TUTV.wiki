@@ -12,7 +12,7 @@ Here are some guidelines:
 
 - Try to keep individual components small. A good way of doing this is to divide a big component into smaller unit components. However, don't divide things too much. You will learn the balance as you go along.
 - It is okay to group multiple related but still distinct components into a folder. Just make sure this folder also has an `index.tsx` file, exporting the correct stuff.
-- If your component is meant to be reusable, it will benefit from some documentation and examples. Writing examples is also a good way to test your code as you are writing it. 
+- If your component is meant to be reusable, it will benefit from some documentation and examples. Writing examples is also a good way to test your code as you are writing it. Read the [Using the style guide](https://github.com/JumboCode/TUTV/wiki/Using-the-style-guide) wiki page to learn more about how to do this.
 
 Putting it all together, here's an example directory structure:
 
