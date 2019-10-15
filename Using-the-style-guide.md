@@ -1,0 +1,11 @@
+To test and document our components, we are going to use a tool called [styleguidist](https://react-styleguidist.js.org) which helps us create a style guide. Who knew?
+
+Using it is very simple. In your component's directory, create a file called `Readme.md`. Let's say your component is called `Button`. Here's what you will write in `Readme.md` to create a simple example:
+
+    Here's how you can display your component in the styleguide. Or whatever documentation text you wanna put here.
+
+    ```jsx
+    <Button />
+    ```
+
+As our project grows, these examples will become more complex, but the basic idea will remain the same.
