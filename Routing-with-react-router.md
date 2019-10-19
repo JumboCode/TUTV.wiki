@@ -1,4 +1,4 @@
-`react-router` handles routing for the app, which allows different pages to display at different URLs in the app. 
+`react-router` is the tool that handles routing for the app, which allows different pages to display at different URLs in the app. 
 
 ## Terminology
 - **routes** are URLs within in the app. If the app was at `www.tutv.example`, the route “`/catalog`” would refer to `www.tutv.example/catalog`, and `/` would refer to `www.tutv.example`.<br/>`react-router` allows us to have different components appear in the app for different user-defined routes.
