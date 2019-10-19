@@ -6,15 +6,16 @@
 * Permissions: String (Member, Admin, Superuser)
 * Request History: Array of Equipment Requests (Filter through all past equipment requests for a given user)
 
-## Equipment
+## Equipment (For each piece or each type?)
 * ID: Integer
 * Name: String
 * Description: String
 * Comments: Array of Strings (Keeping a log of comments from members when they return the equipment)
 * Image: Asset
-* Availability: Array of Unavailable times (?)
+* Availability: Array of Unavailable times (Perhaps we can just filter all requests for open requests that contain this piece of equipment?)
 * Category: String (Video, Audio, Lighting, Misc, etc.)
 * Tags: Array of Strings
+* (Count?)
 
 ## Equipment Request
 * ID: Integer
