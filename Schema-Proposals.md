@@ -27,5 +27,5 @@
 * Proposed Return: Date and Time
 * Actual Checkout: Date and Time
 * Actual Return: Date and Time
-* Status: String (Pending (i.e. haven't been taken out yet), Open (i.e. taken out but not returned), Returned, Canceled)
+* Status: String (Pending/Booked (i.e. haven't been taken out yet), Open (i.e. taken out but not returned), Returned, Canceled)
 
