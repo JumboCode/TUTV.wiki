@@ -2,29 +2,30 @@
 ## Tables
 ### 1. “Types of equipment”
 #### Attributes:
-- id
-- Name (“32 GB SD card”)
+- *id*
+- *name* (“32 GB SD card”)
 - Possibly others
 
-#### Computable properties:
-- count (search for “specific items” linked to this type)
-- count available at any given time:
+#### Computable properties
+This information would be easily computable at runtime from existing database information, but not directly stored.
+- *count* (search for “specific items” linked to this type)
+- *count available at any given time* (procedure follows)
   1. Search for all requests that overlap with that time
   2. Aggregate all equipment encompassed in those requests
   3. Subtract total equipment that's reserved during this time from total inventory numbers
 
 ### 2. “Specific items”
 #### Attributes:
-- id (unique)
-- type - linked to “types of equipment”
-- comments
+- *id* (unique)
+- *type* - linked to “types of equipment”
+- *comments*
 
 ### 3. “Requests”
 #### Attributes:
-- user who requested it - linked to user table
-- start time
-- end time
-- equipment - array linked to “types of equipment”
+- *user making the request* - linked to user table
+- *start time*
+- *end time*
+- *equipment* - array linked to “types of equipment”
 
 # Flow for checkout
 1. When a user begins an equipment request, they must fill out start and end time, since this information affects which pieces of equipment are available
