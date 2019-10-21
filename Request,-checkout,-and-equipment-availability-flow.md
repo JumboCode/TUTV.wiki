@@ -1,12 +1,11 @@
 # Schema notes
-## Tables
-### 1. “Types of equipment”
-#### Attributes:
+## 1. “Types of equipment”
+### Attributes:
 - *id*
 - *name* (“32 GB SD card”)
 - Possibly others
 
-#### Computable properties
+### Computable properties
 This information would be easily computable at runtime from existing database information, but not directly stored.
 - *count* (search for “specific items” linked to this type)
 - *count available at any given time* (procedure follows)
@@ -14,14 +13,14 @@ This information would be easily computable at runtime from existing database in
   2. Aggregate all equipment encompassed in those requests
   3. Subtract total equipment that's reserved during this time from total inventory numbers
 
-### 2. “Specific items”
-#### Attributes:
+## 2. “Specific items”
+### Attributes:
 - *id* (unique)
 - *type* - linked to “types of equipment”
 - *comments*
 
-### 3. “Requests”
-#### Attributes:
+## 3. “Requests”
+##### Attributes:
 - *user making the request* - linked to user table
 - *start time*
 - *end time*
