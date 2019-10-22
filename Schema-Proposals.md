@@ -15,6 +15,7 @@
 * Availability: Array of Unavailable times (Perhaps we can just filter all requests for open requests that contain this piece of equipment?)
 * Category: String (Video, Audio, Lighting, Misc, etc.)
 * Tags: Array of Strings
+* Location: string (+ User) (with User XYZ, gone for repair, unknown)
 * (Count?)
 
 ## Equipment Request
