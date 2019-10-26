@@ -2,3 +2,4 @@ Props are the inputs to components, which are like JavaScript functions. These c
 
 State on the other hand is also variables like props, but directly initialized and managed by the component.
 The state can be initialized by props.
+
