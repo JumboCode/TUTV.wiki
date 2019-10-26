@@ -4,12 +4,15 @@ State on the other hand is also variables like props, but directly initialized a
 
 If our counter button were to be static, with a value of 5 for example, we could reference it using something like: 
 
-```class Counter extends Component {
+```
+class Counter extends Component {
   render() {
     return <button>{this.props.count}</button>;
   }
-}```
+} ```
+
 And then in App.tsx, we would pass in the value of 5 using:
+
 ```<Counter count={5}/>```
 
 However, we use state to make the button dynamic and replace the ```this.props.count``` with ```useState```:
