@@ -4,7 +4,7 @@ State on the other hand is also variables like props, but directly initialized a
 
 If our counter button were to be static, with a value of 5 for example, we could reference it using something like: 
 
-``````class Counter extends Component {
+```class Counter extends Component {
   render() {
     return <button>{this.props.count}</button>;
   }
