@@ -9,15 +9,13 @@ class Counter extends Component {
   render() {
     return <button>{this.props.count}</button>;
   }
-} ```
+}
 
-And then in App.tsx, we would pass in the value of 5 using:
+//And then in App.tsx, we would pass in the value of 5 using:
 
-```<Counter count={5}/>```
+<Counter count={5}/>
 
-However, we use state to make the button dynamic and replace the ```this.props.count``` with ```useState```:
-
-```import React, { useState } from "react";
+//However, we use state to make the button dynamic and replace the this.props.count with useState:
 
 const Hello: React.FC = () => {
   const [counter, setCounter] = useState(0);
