@@ -28,5 +28,4 @@ const Hello: React.FC = () => {
     </div>
   );
 };
-export default Hello;```
-
+export default Hello;
