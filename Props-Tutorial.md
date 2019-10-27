@@ -31,7 +31,7 @@ const Hello: React.FC = () => {
 export default Hello;
 ```
 
-In TypeScript, all objects have types. In order to pass properties to your React component, the properties it is expecting must be defined in a type, usually named in the style of `ComponentNameProps`. This acts like a struct, like below:
+In TypeScript, all objects have types. In order to pass properties to your React component, the properties it is expecting should be defined in a type, usually named in the style of `ComponentNameProps`. This acts like a struct, like below:
 ```
 type SearchBarProps {
    placeholderText: string;
