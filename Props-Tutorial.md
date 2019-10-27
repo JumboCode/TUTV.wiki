@@ -1,4 +1,4 @@
-Props are the inputs to components, which are like JavaScript functions. These components accept props and return React elements describing what should appear on the screen. Props are a way to pass read-only data from a parent to a child component. 
+Props are the inputs to components, which are like JavaScript functions. These components accept props and return React elements describing what should appear on the screen. Props are a way to pass read-only data from a parent to a child component. If you are trying to change a prop from within the component, that usually means it should be managed by state instead.
 
 State on the other hand is also variables like props, but directly initialized and managed by the component.
 
@@ -29,3 +29,15 @@ const Hello: React.FC = () => {
   );
 };
 export default Hello;
+```
+
+In TypeScript, all objects have types. In order to pass properties to your React component, the properties it is expecting must be defined in a type, usually named in the style of `ComponentNameProps`. This acts like a struct, like below:
+```
+type SearchBarProps {
+   placeholderText: string;
+}
+
+const SearchBar: React.FC<SearchBarProps> = (props) => {
+    // we can now access props.placeholderText in the component
+}
+```
