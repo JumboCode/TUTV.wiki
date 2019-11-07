@@ -1,9 +1,9 @@
 ## I. Creating models and a database structure
 - [ ] Scaffold basic models
-  - [ ] User
-  - [ ] EquipmentType
-  - [ ] EquipmentItem
-  - [ ] Request
+  - [x] User
+  - [x] EquipmentType
+  - [x] EquipmentItem
+  - [x] Request
 
 ## II. Beginning API endpoint construction
 Here we will begin creating API endpoints for users of the front-end app to interact with the system.
