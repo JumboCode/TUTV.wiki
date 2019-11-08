@@ -18,6 +18,6 @@ Here we will begin creating API endpoints for users of the front-end app to inte
     - [ ] The back-end can record which user made the request. *requires progress on **III***
 
 ## III. Implement authentication and access control
-Develop a system by which the API can record and verify the identity of a user making an API request. Explore using JWTs with Django since these are easy to work with on the front end and the back end.
+Develop a system by which the API can record and verify the identity of a user making an API request. Explore using [Token Authentication](https://www.django-rest-framework.org/api-guide/authentication/#tokenauthentication) with Django Rest Framework since tokens are easy to work with on the front end and the back end.
 
 After an authentication system is in place, begin securing API endpoints. Make sure only authenticated admin users can make API calls to admin endpoints, and that users can't modify other users' requests, etc. Store information in request records about which user made the request (this information can come from parsing JWT to prevent impersonation attacks, etc).
