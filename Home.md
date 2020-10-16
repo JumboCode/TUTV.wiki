@@ -6,6 +6,7 @@
 # Workflow
 * [Coding style and linting](https://github.com/JumboCode/TUTV/wiki/Coding-style-and-linting)
 * [Using the style guide](https://github.com/JumboCode/TUTV/wiki/Using-the-style-guide)
+* [Heroku deployment process](https://github.com/JumboCode/TUTV/wiki/Heroku-Deployment-Process)
 
 # Guides
 ## Frontend
