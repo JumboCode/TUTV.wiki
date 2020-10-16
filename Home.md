@@ -1,18 +1,20 @@
-# Design
+## Design
 * [Request, checkout, and equipment availability flow](https://github.com/JumboCode/TUTV/wiki/Request,-checkout,-and-equipment-availability-flow)
 * [Schema Proposals](https://github.com/JumboCode/TUTV/wiki/Schema-Proposals)
 * [Backend Roadmap](https://github.com/JumboCode/TUTV/wiki/Backend-roadmap)
 
-# Workflow
+## Workflow
 * [Coding style and linting](https://github.com/JumboCode/TUTV/wiki/Coding-style-and-linting)
 * [Using the style guide](https://github.com/JumboCode/TUTV/wiki/Using-the-style-guide)
 * [Heroku deployment process](https://github.com/JumboCode/TUTV/wiki/Heroku-Deployment-Process)
 
-# Guides
-## Frontend
+## Technical Guides
+### Frontend
 * [Creating a react component](https://github.com/JumboCode/TUTV/wiki/Creating-a-component)
 * [React props](https://github.com/JumboCode/TUTV/wiki/Props-Tutorial)
 * [React state and events](https://github.com/JumboCode/TUTV/wiki/React:-State-and-events)
 * [Routing with react router](https://github.com/JumboCode/TUTV/wiki/Routing-with-react-router)
+
+### Backend
 
 
