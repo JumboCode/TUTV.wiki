@@ -1,3 +1,7 @@
+## Setup
+* [Setup Instructions](https://github.com/JumboCode/TUTV/blob/master/README.md#setup)
+* [Setup Troubleshooting](https://github.com/JumboCode/TUTV/wiki/Setup-Troubleshooting)
+
 ## Design
 * [Request, checkout, and equipment availability flow](https://github.com/JumboCode/TUTV/wiki/Request,-checkout,-and-equipment-availability-flow)
 * [Schema Proposals](https://github.com/JumboCode/TUTV/wiki/Schema-Proposals)
