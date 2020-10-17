@@ -1,4 +1,4 @@
-## Backend setup
+## Backend
 * "Python 3.8 is not found on your system" when running `pipenv install` or `pipenv shell`. 
    * Follow instructions online to install python3.8 for your system. Run `python --version` in the shell to check your python version. If this is not 3.8.x, try `python3 --version`. If you see 3.8.x for either of these, then you have the correct Python version.
 * Missing Python dependency/"Module not found" 
