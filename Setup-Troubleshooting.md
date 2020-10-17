@@ -6,7 +6,7 @@
    * Check that you have the correct dependencies installed. Rerun `pipenv install` and see if that fixes the issue.
    * If all fails, first quit the pipenv environment with `exit` then remove it with `pipenv --rm`. Then reinstall dependencies with `pipenv install`. 
 * "`SECRET_KEY` setting must not be empty"
-   * You need a `.env` file in the project's that specifies the environment variables.
+   * You need a `.env` file in the project's that specifies the environment variables. Reach out to me about what to put in this file. 
    * Make sure that after you place the `.env` file into the project root, you quit the current `pipenv` environment with `exit` and reenter it with `pipenv shell`
 * Error with psycopg2 when running `pipenv install`
    * This is expected. psycopg2 is a PostgreSQL database adapter and it will fail to install if you don't have PostgreSQL on your system. We aren't using PostgreSQL yet (we will eventually) so this package is not required at the moment.
