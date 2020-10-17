@@ -17,4 +17,6 @@
 
 ### Backend
 
+## Production
+* [How Nginx + Gunicorn + Django works](https://vsupalov.com/django-runserver-in-production/)
 
