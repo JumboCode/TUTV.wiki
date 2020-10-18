@@ -18,6 +18,7 @@
 * [React props](https://github.com/JumboCode/TUTV/wiki/Props-Tutorial)
 * [React state and events](https://github.com/JumboCode/TUTV/wiki/React:-State-and-events)
 * [Routing with react router](https://github.com/JumboCode/TUTV/wiki/Routing-with-react-router)
+* [React Hooks in Functional Components vs Class Components](https://medium.com/better-programming/react-hooks-vs-classes-add2676a32f2)
 
 ### Backend
 
